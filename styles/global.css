@@ -60,6 +60,7 @@
   font-size: var(--title-lg-size);
   font-weight: var(--title-lg-weight);
   line-height: var(--title-lg-line);
+  color: var(--base-color-gray-100)
 }
 
 .subtitle {
@@ -67,16 +68,26 @@
   font-size: var(--subtitle-size);
   font-weight: var(--subtitle-weight);
   line-height: var(--subtitle-line);
+  color: var(--base-color-gray-200);
 }
 
 .text-md {
   font-family: var(--font-text);
   font-size: var(--text-md-size);
   line-height: var(--text-md-line);
+  color: var(--base-color-gray-200);
 }
 
 .text-sm {
   font-family: var(--font-text);
   font-size: var(--text-sm-size);
   line-height: var(--text-sm-line);
+  color: var(--base-color-gray-300);
+}
+
+body{
+  background-color:var(--gray-200);
+}
+.gap-8{
+  gap:8px;
 }
