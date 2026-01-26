@@ -2,6 +2,81 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: "Open Sans", sans-serif;
 }
 
+
+:root {
+
+    /* Font families */
+    --font-title: 'Asap', sans-serif;
+    --font-subtitle: 'Inconsolata', monospace;
+    --font-text: 'Maven Pro', sans-serif;
+
+    /* Titles */
+    --title-lg-size: 56px;
+    --title-lg-weight: 700;
+    --title-lg-line: 120%;
+
+    --title-md-size: 24px;
+    --title-md-weight: 700;
+    --title-md-line: 120%;
+
+    --title-sm-size: 16px;
+    --title-sm-weight: 700;
+    --title-sm-line: 120%;
+
+    /* Subtitle */
+    --subtitle-size: 20px;
+    --subtitle-weight: 400;
+    --subtitle-line: 120%;
+
+    /* Text */
+    --text-md-size: 16px;
+    --text-md-line: 140%;
+
+    --text-sm-size: 14px;
+    --text-sm-line: 140%;
+
+    /* Primary colors */
+    --primary-color-red: #E3646E;
+    --primary-color-purple: #BB72E9;
+    --primary-color-blue: #3996DB;
+    --primary-color-green: #82BC4F;
+    --primary-color-yellow: #EABD5F;
+
+    /* Base gray colors */
+    --base-color-gray-100: #E2E4E9;
+    --base-color-gray-200: #C0C4CE;
+    --base-color-gray-300: #878EA1;
+    --base-color-gray-400: #292C34;
+    --base-color-gray-500: #16181D;
+    --base-color-gray-600: #0D0E11;
+
+}
+
+/* Classes for typography */
+.title-lg {
+  font-family: var(--font-title);
+  font-size: var(--title-lg-size);
+  font-weight: var(--title-lg-weight);
+  line-height: var(--title-lg-line);
+}
+
+.subtitle {
+  font-family: var(--font-subtitle);
+  font-size: var(--subtitle-size);
+  font-weight: var(--subtitle-weight);
+  line-height: var(--subtitle-line);
+}
+
+.text-md {
+  font-family: var(--font-text);
+  font-size: var(--text-md-size);
+  line-height: var(--text-md-line);
+}
+
+.text-sm {
+  font-family: var(--font-text);
+  font-size: var(--text-sm-size);
+  line-height: var(--text-sm-line);
+}
