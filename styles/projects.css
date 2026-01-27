@@ -1,0 +1,8 @@
+p {
+    color: var(--primary-color-red);
+    font-family: var(--font-subtitle);
+    font-size: var(--subtitle-size);
+    font-weight: var(--subtitle-weight);
+    line-height: var(--subtitle-line);
+    
+}
