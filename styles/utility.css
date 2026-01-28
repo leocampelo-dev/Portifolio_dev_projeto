@@ -9,3 +9,13 @@
   justify-items: center; 
 }
 
+.icon {
+  padding: 0.75rem;
+  border-radius: 50%;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.icon:hover {
+  background-color: rgba(255,255,255,0.08);
+  transform: scale(1.1);
+}
