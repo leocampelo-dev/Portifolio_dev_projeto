@@ -1,0 +1,55 @@
+.services {
+    height: 480px;
+    max-width: 100%;
+    background-color: var(--base-color-gray-600);
+}
+
+#meus-servicos {
+
+    font-family: var(--font-subtitle);
+    font-size: var(--subtitle-size);
+    font-weight: var(--subtitle-weight);
+    line-height: var(--subtitle-line);
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    color: var(--primary-color-red);
+    padding-top: 88px;
+    padding-bottom: 8px;
+}
+
+#meus-servicos .title-md {
+    padding-bottom: 56px;
+}
+
+
+#services-list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-align: left;
+    gap: 40px;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    border-color: var(--base-color-gray-500);
+    border-style: solid;
+    border-width: 1px;
+    padding: 20px;
+    border-radius: 12px;
+    height: 155px;
+    width: 280px;
+
+    img {
+        width: 48px;
+        height: 48px;
+        margin-bottom: 20px;
+        display: block;
+    }
+
+    p {
+        justify-self: start; /* Alinha o último item à esquerda */
+    }
+}

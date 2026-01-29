@@ -64,10 +64,12 @@
 }
 
 .title-sm {
+  font-family: var(--font-title);
   font-size: var(--title-sm-size);
   font-weight: var(--title-sm-weight);
   line-height: var(--title-sm-line);
   color: var(--base-color-gray-100);
+  
 }
 
 .subtitle {

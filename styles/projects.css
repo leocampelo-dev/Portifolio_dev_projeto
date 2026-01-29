@@ -4,7 +4,7 @@
     background-color: var(--base-color-gray-500);
 }
 
-p {
+#desc_project {
     color: var(--primary-color-red);
     font-family: var(--font-subtitle);
     font-size: var(--subtitle-size);
@@ -33,7 +33,7 @@ h2 {
         "project4 project5 project6";
     margin: 0 auto;
     justify-content: center;
-    padding-bottom: 144px;
+    padding-bottom: 100px;
 }
 
 .project-card:nth-child(1) {
